@@ -1,0 +1,1 @@
+import{p as e}from"./Bhw2TOl6.js";function t(t,n){throw new e(t,n)}export{t};
