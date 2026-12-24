@@ -1,0 +1,1 @@
+import{p as e}from"./B2YX0byN.js";function t(t,n){throw new e(t,n)}export{t};
