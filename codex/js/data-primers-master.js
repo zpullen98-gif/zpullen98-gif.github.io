@@ -20,7 +20,7 @@ facts:[
 traps:[
 "Talking to fill silence. The examiner's pause is not an invitation.",
 "Answering a bigger question than the one asked.",
-"Correcting yourself three times. State the best answer and commit."]},
+"Correcting yourself three times. State one answer and commit."]},
 
 {cat:"Burgundy",
 lead:"Burgundy at Master level is recitation under pressure: grand cru rosters by commune, monopoles with owners, and the ability to place any climat on the slope without hesitating.",
@@ -41,7 +41,7 @@ exam:"Growths by commune, Sauternes' eleven premiers, Right Bank revisions and w
 facts:[
 ["The list by commune","Saint-Julien's five seconds; Pauillac's three firsts and Pichon split; Margaux's third growths; Saint-Estèphe's Cos and Montrose without a first."],
 ["Revision politics","Saint-Émilion revises each decade: 2022 left Pavie and Figeac as 'A' after Ausone, Cheval Blanc and Angélus withdrew. Pomerol has never classified anything."],
-["Vintages with character","1982 (Parker's making), 1989/1990 the twins, 2000, 2005, 2009 hedonistic versus 2010 classical, 2016; the failures 1992, 2013, the 2017 frost."],
+["Vintages with character","1982 (the vintage that made an American critic), 1989/1990 the twins, 2000, 2005, 2009 hedonistic versus 2010 classical, 2016; the failures 1992, 2013, the 2017 frost."],
 ["Commerce","Courtier takes ~2%; négociants distribute; en primeur is a futures bet; La Place now sells Opus One and Masseto."]],
 traps:[
 "Saying 'Saint-Émilion Grand Cru' as though it were a classification rank.",
@@ -63,7 +63,7 @@ traps:[
 
 {cat:"Loire",
 lead:"The Loire's breadth is the test. An examiner will walk you downstream and expect grape, style and sweetness at every stop.",
-exam:"Appellation-to-grape across the whole river, Chenin's dry-versus-sweet map, Sancerre's soils, Muscadet's crus, the great sweet vintages.",
+exam:"Appellation-to-grape across the whole river, Chenin's dry-versus-sweet map, Sancerre's soils, Muscadet's crus, the sweet vintages.",
 facts:[
 ["Walk the river","Muscadet (Melon), then Anjou-Saumur (Chenin, Cabernet Franc, Grolleau), then Touraine (Chenin, Cab Franc, Côt), then Centre (Sauvignon, Pinot Noir)."],
 ["Sweet Chenin's hierarchy","Coteaux du Layon, with Quarts de Chaume (the Loire's only Grand Cru, 2011) and Bonnezeaux inside it. 1947 is the mythical vintage."],
@@ -106,7 +106,7 @@ exam:"Grape minimums, Provence's forgotten 1955 classification, Languedoc crus, 
 facts:[
 ["Minimums","Bandol at least 50% Mourvèdre and 18 months wood; Cahors at least 70% Malbec; Corbières-Boutenac at least 30% Carignan."],
 ["Forgotten classification","The Crus Classés des Côtes de Provence: 23 classified in 1955, 18 surviving, never revised. Palette is tiny, under 50 ha, and Château Simone makes about half of it; Crémade and Henri Bonnaud share the rest."],
-["Southwest","Madiran's Tannat and micro-oxygenation (Ducournau, early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
+["Southwest","Madiran's Tannat and micro-oxygenation (early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
 ["Roussillon","Banyuls (rimage = early-bottled vintage), Maury, Rivesaltes with rancio in glass bonbonnes."]],
 traps:[
 "Attributing Jurançon's sweetness to botrytis.",
@@ -140,7 +140,7 @@ traps:[
 "Missing that Franciacorta Riserva requires 60 months."]},
 
 {cat:"Italy Central & South",
-lead:"Sangiovese's aliases, one legendary trap, and a south the examiners now take as seriously as Tuscany.",
+lead:"Sangiovese's aliases, one well-known trap, and a south the examiners now take as seriously as Tuscany.",
 exam:"Brunello's crisis and rules, Chianti Classico's tiers and UGAs, Super Tuscan legal history, Carmignano's Medici precedent, Etna's contrade.",
 facts:[
 ["Brunellopoli","2008 blending investigation, US import holds, and the consorzio's vote late in 2008 retaining 100% Sangiovese. Know the chronology."],
@@ -232,12 +232,12 @@ traps:[
 
 {cat:"California",
 lead:"Master California is AVA fluency plus market history. Expect questions about ownership, trademarks and movements as often as about soil.",
-exam:"AVA geography and conjunctive labelling, To Kalon's ownership, Pritchard Hill's status, the 1976 details, the cult era, In Pursuit of Balance.",
+exam:"AVA geography and conjunctive labelling, To Kalon's ownership, Pritchard Hill's status, the 1976 details, the mailing-list era, In Pursuit of Balance.",
 facts:[
 ["To Kalon","Planted 1868 by H.W. Crabb; since divided among several owners, the Robert Mondavi Winery and Beckstoffer among them, and the name has been litigated."],
 ["Not an AVA","Pritchard Hill is effectively a controlled name, not an appellation. Colgin and Bryant label Napa Valley."],
 ["Wind as terroir","The Petaluma Gap (2017) is defined primarily by wind, the first US AVA justified that way."],
-["Movements","Rhône Rangers; the 1990s cult Cabernets; In Pursuit of Balance (2011 to 2016) arguing restraint and disbanding claiming victory."]],
+["Movements","Rhône Rangers; the 1990s mailing-list Cabernets; In Pursuit of Balance (2011 to 2016) arguing restraint and disbanding claiming victory."]],
 traps:[
 "Swapping the two 1976 winners: Montelena for Chardonnay, Stag's Leap Wine Cellars for Cabernet.",
 "Forgetting Napa's conjunctive labelling requirement since 1990 (California Business & Professions Code §25241).",
@@ -300,7 +300,7 @@ lead:"Dates, and then honesty. A Master-level South Africa answer acknowledges t
 exam:"Founding chronology, Pinotage's breeding, WO structure, Swartland and old-vine certification, Constantia, transformation.",
 facts:[
 ["Chronology","1659 first vintage; 1685 Constantia; 1925 Pinotage bred by Perold; 1973 WO; 1997 the KWV's statutory control ends."],
-["Old Vine Project","Certified Heritage Vineyards seal requires documented 35+ year vines with the planting date on the bottle, Rosa Kruger's registry."],
+["Old Vine Project","Certified Heritage Vineyards seal requires documented 35+ year vines with the planting date on the bottle, recorded in the project's registry."],
 ["Swartland","Dry-farmed bush vines on schist and granite; Sadie's Columella and Palladius; Mullineux bottling Syrah by soil type."],
 ["The ethical layer","The dop system's legacy, WIETA certification, equity schemes and black-owned brands: speak to it fluently."]],
 traps:[
@@ -358,7 +358,7 @@ facts:[
 traps:[
 "Claiming minerality is tasted directly from rock.",
 "Answering climate questions with latitude instead of mechanism.",
-"Forgetting that most great vineyards sit on transported, not in-situ, soils."]},
+"Forgetting that most classic vineyards sit on transported, not in-situ, soils."]},
 
 {cat:"Spirits & Cocktails",
 lead:"At Master level spirits arrive mid-service, while your hands are occupied. Recipes must be reflexive and legal definitions exact.",
