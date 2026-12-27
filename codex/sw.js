@@ -1,6 +1,6 @@
 /* The Sommelier's Codex: service worker.
    Bump CACHE on every deploy; that string is the whole update mechanism. */
-const CACHE = 'oot-codex-v214';
+const CACHE = 'oot-codex-v215';
 importScripts('./js/data-teaching-images.js?v=4', './js/teaching-cache.js?v=1');
 
 /* Both the reviewed SVG atlas and original JPG maps stay out of ASSETS.
@@ -213,6 +213,9 @@ const ASSETS = [
   './js/codex83.js',
   './js/data-guest-court.js',
   './js/codex84.js',
+  './js/data-compare-pairs.js',
+  './js/data-twins.js',
+  './js/codex85.js',
   './js/boot.js',
   './fonts/cinzel-normal-400-900-latin.woff2',
   './fonts/cinzel-normal-400-900-latin-ext.woff2',
