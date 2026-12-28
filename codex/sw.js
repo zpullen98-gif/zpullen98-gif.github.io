@@ -1,6 +1,6 @@
 /* The Sommelier's Codex: service worker.
    Bump CACHE on every deploy; that string is the whole update mechanism. */
-const CACHE = 'oot-codex-v218';
+const CACHE = 'oot-codex-v219';
 importScripts('./js/data-teaching-images.js?v=4', './js/teaching-cache.js?v=1');
 
 /* Both the reviewed SVG atlas and original JPG maps stay out of ASSETS.
@@ -175,6 +175,143 @@ const ASSETS = [
   './js/data-grapes-table.js',
   './js/codex57.js',
   './js/data-flagships.js',
+  './js/flagships/champagne.js',
+  './js/flagships/burgundy-chablis.js',
+  './js/flagships/burgundy-nuits.js',
+  './js/flagships/burgundy-beaune.js',
+  './js/flagships/bordeaux-left.js',
+  './js/flagships/bordeaux-right.js',
+  './js/flagships/bordeaux-sauternes.js',
+  './js/flagships/rhone-north.js',
+  './js/flagships/rhone-south.js',
+  './js/flagships/loire.js',
+  './js/flagships/alsace.js',
+  './js/flagships/beaujolais.js',
+  './js/flagships/piedmont.js',
+  './js/flagships/tuscany-chianti.js',
+  './js/flagships/tuscany-montalcino.js',
+  './js/flagships/tuscany-bolgheri.js',
+  './js/flagships/veneto.js',
+  './js/flagships/friuli.js',
+  './js/flagships/trentino-alto-adige.js',
+  './js/flagships/campania.js',
+  './js/flagships/sicily.js',
+  './js/flagships/rioja.js',
+  './js/flagships/ribera-del-duero.js',
+  './js/flagships/priorat.js',
+  './js/flagships/jerez.js',
+  './js/flagships/rias-baixas.js',
+  './js/flagships/douro.js',
+  './js/flagships/madeira.js',
+  './js/flagships/mosel.js',
+  './js/flagships/rheingau.js',
+  './js/flagships/pfalz.js',
+  './js/flagships/wachau.js',
+  './js/flagships/burgenland.js',
+  './js/flagships/tokaj.js',
+  './js/flagships/santorini.js',
+  './js/flagships/napa.js',
+  './js/flagships/sonoma.js',
+  './js/flagships/central-coast.js',
+  './js/flagships/willamette.js',
+  './js/flagships/columbia.js',
+  './js/flagships/barossa.js',
+  './js/flagships/margaret-river.js',
+  './js/flagships/hunter.js',
+  './js/flagships/coonawarra.js',
+  './js/flagships/marlborough.js',
+  './js/flagships/central-otago.js',
+  './js/flagships/stellenbosch.js',
+  './js/flagships/swartland.js',
+  './js/flagships/mendoza.js',
+  './js/flagships/maipo.js',
+  './js/flagships/colchagua.js',
+  './js/flagships/provence.js',
+  './js/flagships/languedoc-roussillon.js',
+  './js/flagships/jura.js',
+  './js/flagships/savoie.js',
+  './js/flagships/south-west-france.js',
+  './js/flagships/corsica.js',
+  './js/flagships/lombardy.js',
+  './js/flagships/umbria.js',
+  './js/flagships/abruzzo.js',
+  './js/flagships/puglia.js',
+  './js/flagships/sardinia.js',
+  './js/flagships/emilia-romagna.js',
+  './js/flagships/marche.js',
+  './js/flagships/liguria-valle-d-aosta.js',
+  './js/flagships/lazio.js',
+  './js/flagships/calabria-basilicata.js',
+  './js/flagships/bierzo.js',
+  './js/flagships/rueda-toro.js',
+  './js/flagships/navarra.js',
+  './js/flagships/penedes.js',
+  './js/flagships/la-mancha.js',
+  './js/flagships/jumilla-yecla.js',
+  './js/flagships/canary-islands.js',
+  './js/flagships/txakoli.js',
+  './js/flagships/ribeiro-ribeira-sacra.js',
+  './js/flagships/vinho-verde.js',
+  './js/flagships/dao.js',
+  './js/flagships/bairrada.js',
+  './js/flagships/lisboa.js',
+  './js/flagships/tejo.js',
+  './js/flagships/setubal.js',
+  './js/flagships/alentejo.js',
+  './js/flagships/ahr.js',
+  './js/flagships/nahe.js',
+  './js/flagships/rheinhessen.js',
+  './js/flagships/franken.js',
+  './js/flagships/wurttemberg.js',
+  './js/flagships/baden.js',
+  './js/flagships/mittelrhein.js',
+  './js/flagships/wien.js',
+  './js/flagships/weinviertel.js',
+  './js/flagships/steiermark.js',
+  './js/flagships/eger.js',
+  './js/flagships/matra.js',
+  './js/flagships/sopron.js',
+  './js/flagships/badacsony.js',
+  './js/flagships/somlo.js',
+  './js/flagships/szekszard.js',
+  './js/flagships/villany.js',
+  './js/flagships/kunsag.js',
+  './js/flagships/naoussa.js',
+  './js/flagships/amyndeon.js',
+  './js/flagships/goumenissa.js',
+  './js/flagships/rapsani.js',
+  './js/flagships/nemea.js',
+  './js/flagships/mantinia.js',
+  './js/flagships/crete.js',
+  './js/flagships/kefalonia.js',
+  './js/flagships/samos.js',
+  './js/flagships/finger-lakes.js',
+  './js/flagships/long-island.js',
+  './js/flagships/virginia.js',
+  './js/flagships/salta.js',
+  './js/flagships/la-rioja.js',
+  './js/flagships/san-juan.js',
+  './js/flagships/patagonia.js',
+  './js/flagships/elqui-limari.js',
+  './js/flagships/aconcagua-casablanca.js',
+  './js/flagships/curico-maule.js',
+  './js/flagships/itata-bio-bio.js',
+  './js/flagships/clare-valley.js',
+  './js/flagships/mclaren-vale.js',
+  './js/flagships/yarra-valley.js',
+  './js/flagships/rutherglen.js',
+  './js/flagships/tasmania.js',
+  './js/flagships/gisborne.js',
+  './js/flagships/hawkes-bay.js',
+  './js/flagships/martinborough.js',
+  './js/flagships/nelson.js',
+  './js/flagships/canterbury-waipara.js',
+  './js/flagships/paarl.js',
+  './js/flagships/franschhoek.js',
+  './js/flagships/constantia.js',
+  './js/flagships/elgin.js',
+  './js/flagships/walker-bay.js',
+  './js/flagships/robertson.js',
   './js/codex58.js',
   './js/data-champagne.js',
   './js/codex59.js',
@@ -222,6 +359,7 @@ const ASSETS = [
   './js/codex87.js',
   './js/data-class-courses.js',
   './js/codex88.js',
+  './js/codex89.js',
   './js/boot.js',
   './fonts/cinzel-normal-400-900-latin.woff2',
   './fonts/cinzel-normal-400-900-latin-ext.woff2',
@@ -240,28 +378,30 @@ const ASSETS = [
   './icons/apple-touch-icon.png'
 ];
 
+/* The install (codex89, as this copy keeps it). ASSETS are fetched with cache:'no-cache', so the HTTP cache may
+   answer only what the server confirms is current, in batches of BATCH, never more requests than that at once, and
+   each body is read inside its batch, so no unread answer holds a connection open.
+
+   This copy keeps its own rule that one failed asset never fails the whole install: addAll style atomicity would
+   leave the worker with NO cache when one entry is missing, and ASSETS here reach outside the wing into
+   ../shared/, so a reorganised shared/ would take the entire Codex offline shell down with it. First Light
+   precaches this way for the same reason. A failure is logged and the rest are kept. */
+const BATCH = 6;
 self.addEventListener('install', e => {
-  /* Precache one asset at a time rather than with addAll.
-
-     addAll is atomic: one 404 rejects the whole call and the worker installs
-     with NO cache, so the wing looks healthy online and is completely broken
-     offline. That became a real risk when '../shared/oot-bar.js' was added to
-     ASSETS: it is the only entry that leaves this directory, so a reorganised
-     shared/ would take the entire Codex offline shell down with it. First
-     Light already precaches this way, for exactly this reason.
-
-     cache:'reload' bypasses the HTTP cache so a new SW never precaches stale copies. */
   e.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     const failed = [];
-    for (const url of ASSETS) {
-      try {
-        const res = await fetch(new Request(url, { cache: 'reload' }));
-        if (!res.ok) { failed.push(url + ' -> HTTP ' + res.status); continue; }
-        await cache.put(url, res);
-      } catch (err) {
-        failed.push(url + ' -> ' + err.message);
-      }
+    for (let at = 0; at < ASSETS.length; at += BATCH) {
+      await Promise.all(ASSETS.slice(at, at + BATCH).map(async url => {
+        try {
+          const res = await fetch(new Request(url, { cache: 'no-cache' }));
+          if (!res.ok) { failed.push(url + ' -> HTTP ' + res.status); return; }
+          const body = await res.blob();
+          await cache.put(url, new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers }));
+        } catch (err) {
+          failed.push(url + ' -> ' + err.message);
+        }
+      }));
     }
     if (failed.length) {
       console.error("The Sommelier's Codex: " + failed.length + ' of ' + ASSETS.length +
