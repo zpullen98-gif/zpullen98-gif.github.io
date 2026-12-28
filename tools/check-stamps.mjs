@@ -71,7 +71,7 @@
    a failure that names the file and the rule, never a stack trace. Exit 1
    on any failure, 0 with a one-line summary otherwise. Replaces the stamp
    half of the monorepo's check-publish and bump-shared for this checkout. */
-import { existsSync, statSync } from 'node:fs';
+import { existsSync, statSync, readFileSync } from 'node:fs';
 import { join, posix } from 'node:path';
 import * as lib from './lib.mjs';
 
@@ -317,6 +317,13 @@ function cacheNumber(name) { const m = String(name).match(/(\d+)$/); return m ? 
 
 /* ---------- rule two: the wing shells against their workers ---------- */
 
+/* Scripts a wing loads on demand rather than by a tag in its shell: each set is a directory under the wing and
+   the tagged loader that fetches from it. A file there needs no tag, but the loader must be tagged in the shell
+   and the tagged file that maps each one must name it, so an untagged script is excused only while something real
+   can still load it. codex89 splits the Codex flagships into a boot file, whose FLAGSHIP_SPLIT names every group
+   file under js/flagships/, and one file per group, which codex89's loader fetches when a page first needs it. */
+const ON_DEMAND = { codex: [{ dir: 'codex/js/flagships/', loader: 'codex/js/codex89.js', map: 'codex/js/data-flagships.js' }] };
+
 let shellTags = 0, workerEntries = 0, carried = 0;
 for (const surface of lib.SURFACES.filter(s => s.dir !== '.' && !s.built)) {
   const report = surface.exempt
@@ -338,6 +345,12 @@ for (const surface of lib.SURFACES.filter(s => s.dir !== '.' && !s.built)) {
     if (!surface.exempt) workerEntries++;
     const ext = extOf(rel);
     if (!exists(rel)) { report(`${surface.worker}: ASSETS lists ${entry} but ${rel} does not exist, so the precache would 404 and the wing would run without it offline`); continue; }
+    const lazy = (ON_DEMAND[surface.id] || []).find(d => rel.startsWith(d.dir));
+    if (lazy && ext === 'js' && !tagged.has(rel)) {
+      if (!tagged.has(lazy.loader)) report(`${surface.worker}: ASSETS lists ${entry}, loaded on demand by ${lazy.loader}, but ${surface.shell} has no tag for that loader`);
+      else if (!tagged.has(lazy.map) || !readFileSync(join(lib.ROOT, lazy.map), 'utf8').includes(rel.slice(surface.dir.length + 1))) report(`${surface.worker}: ASSETS lists ${entry}, but ${lazy.map} does not name it, so nothing loads it`);
+      continue;
+    }
     if ((ext === 'js' || ext === 'css') && !tagged.has(rel)) {
       report(`${surface.worker}: ASSETS lists ${entry} but ${surface.shell} has no tag for it; every reader downloads it on every bump for nothing`);
     }
