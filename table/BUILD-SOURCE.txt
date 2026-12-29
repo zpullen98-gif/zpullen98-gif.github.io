@@ -1,7 +1,7 @@
 The World Table
-commit 7cbe4c6d76710335e7bb9665b28ad1793f08a44d (uncommitted changes present)
-branch spanish
-built  2026-12-29T02:03:10.484Z
+commit 9f0aa520fba1bda1a9b3b6ea5e31cea2a93a5df3 (uncommitted changes present)
+branch french
+built  2026-12-29T04:18:43.517Z
 
 Written by tools/postbuild.mjs. The monorepo wing is a copy of this
 directory; this file is how a copy says where it came from.
