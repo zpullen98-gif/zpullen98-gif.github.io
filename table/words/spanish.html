@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<link rel="icon" href="/table/favicon.svg" />
+		<meta name="theme-color" content="#081510" media="(prefers-color-scheme: dark)" />
+		<meta name="theme-color" content="#f3ead8" media="(prefers-color-scheme: light)" />
+		<script>
+			/**
+			 * Service (day/night) is read synchronously, before first paint.
+			 *
+			 * This is the single reason preferences live in localStorage rather than
+			 * in the IndexedDB store with everything else: IndexedDB is async, so a
+			 * theme kept there paints the default service first and corrects itself
+			 * a frame later, a flash of the wrong page on every cold load.
+			 */
+			try {
+				var p = JSON.parse(localStorage.getItem('wt.prefs.v1') || '{}');
+				if (p.service === 'day' || p.service === 'night') {
+					document.documentElement.dataset.service = p.service;
+				}
+			} catch (e) {
+				/* corrupt or unavailable storage: fall through to prefers-color-scheme */
+			}
+		</script>
+		<script src="/table/service/oot-service.js" data-wing="table"></script>
+		<link rel="stylesheet" href="/table/shared/oot-home.css">
+		<link href="/table/_app/immutable/entry/start.CQWtO7r0.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BjmC7upA.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BoceEB4j.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/Dt-HX3Vu.js" rel="modulepreload">
+		<link href="/table/_app/immutable/entry/app.B2CCvtvv.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/HclGiUj8.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BHivBCAy.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/xihTtKlq.js" rel="modulepreload">
+		<link href="/table/_app/immutable/nodes/0.D3WnLVDh.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/1DxcOJHi.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/gPXPtRXR.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/CToS_KAC.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/DMqPiN8k.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/Pd4fdmUI.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/DDxZ1s1m.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BOlAdsqz.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/z4Dbx0rv.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/QdiKxC0F.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/Cyvqjpss.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BtiMCDgk.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BfW2-5_Y.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/PZiy5NTr.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/DQHYlXAW.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/JZTIpkKj.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/UlicM7vG.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/CiIwqD0n.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/BGlSU4N_.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/D1vfuOAL.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/Bpni3umw.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/D9HsSYZX.js" rel="modulepreload">
+		<link href="/table/_app/immutable/nodes/48.DfEWcWsw.js" rel="modulepreload">
+		<link href="/table/_app/immutable/chunks/DRByVC-c.js" rel="modulepreload">
+		<!--12qhfyh--><!--[0--><link rel="manifest" href="/manifest.webmanifest"/><!--]--> <meta name="apple-mobile-web-app-capable" content="yes"/> <meta name="apple-mobile-web-app-status-bar-style" content="black"/> <meta name="apple-mobile-web-app-title" content="Outside Of Time"/> <meta name="description" content="An interactive culinary compendium: 1844 recipes across 171 chapters, a 797-term chef’s lexicon, pantry matching and a ten-semester path of study."/><!----><!--18dcgz--><!----><title>Spanish for the table · The World Table</title>
+		<link href="/table/_app/immutable/assets/0.CNeJtEyt.css" rel="stylesheet">
+		<link href="/table/_app/immutable/assets/48.BPHm16xa.css" rel="stylesheet">
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents"><!--[--><!--[0--><!--[--><a class="skip" href="#main">Skip to content</a> <div id="oot-service-slot" data-print="hide"></div> <header class="house-masthead svelte-12qhfyh"><picture class="house-art svelte-12qhfyh" aria-hidden="true" data-print="hide"><source media="(max-width: 599px)" srcset="/table/house/world-table-library-v1.phone.webp" type="image/webp" width="768" height="512"/> <img src="/table/house/world-table-library-v1.webp" width="1536" height="1024" alt="" fetchpriority="high" decoding="async" class="svelte-12qhfyh"/></picture> <div class="shell head-inner svelte-12qhfyh"><div class="brand svelte-12qhfyh"><!----><p class="brandline svelte-12qhfyh"><a href="/table" class="svelte-12qhfyh">The World <em class="svelte-12qhfyh">Table</em></a><!----></p><!----></div></div></header> <nav class="modebar svelte-12qhfyh" data-print="hide" aria-label="Sections"><div class="shell modebar-inner svelte-12qhfyh"><!--[--><a class="modetab svelte-12qhfyh" href="/table/">Home<!--[-1--><!--]--></a><a class="modetab svelte-12qhfyh" href="/table/menu">Brennan’s<!--[-1--><!--]--></a><a class="modetab svelte-12qhfyh" href="/table/flashcards">Practise<!--[-1--><!--]--></a><a class="modetab svelte-12qhfyh" href="/table/library">Library<!--[-1--><!--]--></a><a class="modetab svelte-12qhfyh quiet on" aria-current="page" href="/table/more">More<!--[-1--><!--]--></a><!--]--></div></nav> <!--[-1--><!--]--> <!--[-1--><!--]--> <main id="main" class="house-main svelte-12qhfyh" tabindex="-1"><!--[0--><div class="backsentinel svelte-iugoeh" aria-hidden="true"></div> <div class="backline svelte-iugoeh" data-print="hide"><div class="shell backrow svelte-iugoeh"><button type="button" class="chip back svelte-iugoeh">Back</button> <!--[-1--><!--]--></div></div><!--]--> <!--[--><div class="shell view words svelte-18dcgz"><header class="head svelte-18dcgz"><h1 class="svelte-18dcgz">Spanish for the table</h1> <p class="lede">1,487 words and phrases for the table, the kitchen and the market, in the Spanish of Mexico and Central America, with the word used in Spain where it differs. Each carries a say it respelling: the capitals are the stressed syllable.</p> <p class="jump svelte-18dcgz"><a href="#w-drill" class="svelte-18dcgz">Drill these words, both ways</a></p></header> <div class="search svelte-18dcgz"><input value="" type="search" placeholder="Search English or Spanish: try “pina” or “shrimp”" aria-label="Search the words" autocomplete="off" spellcheck="false" class="svelte-18dcgz"/> <!--[-1--><!--]--></div> <!--[-1--><!--[--><section aria-labelledby="w-table"><h2 id="w-table" class="side svelte-18dcgz">At the table</h2> <!--[--><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Greeting and seating</span> <span class="n svelte-18dcgz">50</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">While they wait</span> <span class="n svelte-18dcgz">27</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">The menu and the specials</span> <span class="n svelte-18dcgz">32</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Taking the order</span> <span class="n svelte-18dcgz">35</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Allergies and diets</span> <span class="n svelte-18dcgz">42</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Wine and cocktails</span> <span class="n svelte-18dcgz">70</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Checking back</span> <span class="n svelte-18dcgz">28</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Problems and apologies</span> <span class="n svelte-18dcgz">31</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">The bill</span> <span class="n svelte-18dcgz">34</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Goodbyes</span> <span class="n svelte-18dcgz">22</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Numbers and time</span> <span class="n svelte-18dcgz">88</span></summary> <!--[-1--><!--]--></details><!--]--></section><section aria-labelledby="w-kitchen"><h2 id="w-kitchen" class="side svelte-18dcgz">In the kitchen</h2> <!--[--><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Stations and the brigade</span> <span class="n svelte-18dcgz">31</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Calls on the line</span> <span class="n svelte-18dcgz">56</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Kitchen talk</span> <span class="n svelte-18dcgz">97</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Kitchen tools</span> <span class="n svelte-18dcgz">69</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Methods</span> <span class="n svelte-18dcgz">64</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Cuts</span> <span class="n svelte-18dcgz">24</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Doneness</span> <span class="n svelte-18dcgz">32</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Safety and allergens</span> <span class="n svelte-18dcgz">81</span></summary> <!--[-1--><!--]--></details><!--]--></section><section aria-labelledby="w-ingredients"><h2 id="w-ingredients" class="side svelte-18dcgz">Ingredients and dishes</h2> <!--[--><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Produce</span> <span class="n svelte-18dcgz">94</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Herbs and chillies</span> <span class="n svelte-18dcgz">33</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Spices</span> <span class="n svelte-18dcgz">31</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Fish and shellfish</span> <span class="n svelte-18dcgz">61</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Meat</span> <span class="n svelte-18dcgz">41</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Poultry</span> <span class="n svelte-18dcgz">20</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Dairy and eggs</span> <span class="n svelte-18dcgz">31</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">The pantry</span> <span class="n svelte-18dcgz">50</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Baking and sweets</span> <span class="n svelte-18dcgz">41</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Behind the bar</span> <span class="n svelte-18dcgz">41</span></summary> <!--[-1--><!--]--></details><details class="group svelte-18dcgz"><summary class="svelte-18dcgz"><span class="gname svelte-18dcgz">Words from the Brennan’s menu</span> <span class="n svelte-18dcgz">131</span></summary> <!--[-1--><!--]--></details><!--]--></section><!--]--><!--]--> <section class="drill svelte-18dcgz" aria-labelledby="w-drill"><h2 id="w-drill" class="side svelte-18dcgz" tabindex="-1">Drill</h2> <!--[-1--><!--[-1--><!--]--> <div class="setup svelte-18dcgz"><label class="svelte-18dcgz"><span>From</span> <select class="chip svelte-18dcgz" aria-label="Drill from"><option value="all" selected="">Every section</option><!--[--><optgroup label="At the table"><option value="table">All of at the table</option> <!--[--><option value="greeting-seating">Greeting and seating</option><option value="waiting">While they wait</option><option value="menu-specials">The menu and the specials</option><option value="ordering">Taking the order</option><option value="allergies-diets">Allergies and diets</option><option value="wine-cocktails">Wine and cocktails</option><option value="checking-back">Checking back</option><option value="problems-apologies">Problems and apologies</option><option value="the-bill">The bill</option><option value="goodbye">Goodbyes</option><option value="numbers-time">Numbers and time</option><!--]--></optgroup><optgroup label="In the kitchen"><option value="kitchen">All of in the kitchen</option> <!--[--><option value="stations-brigade">Stations and the brigade</option><option value="line-calls">Calls on the line</option><option value="kitchen-talk">Kitchen talk</option><option value="kitchen-tools">Kitchen tools</option><option value="methods">Methods</option><option value="cuts">Cuts</option><option value="doneness">Doneness</option><option value="safety-allergens">Safety and allergens</option><!--]--></optgroup><optgroup label="Ingredients and dishes"><option value="ingredients">All of ingredients and dishes</option> <!--[--><option value="produce">Produce</option><option value="herbs-chiles">Herbs and chillies</option><option value="spices">Spices</option><option value="seafood">Fish and shellfish</option><option value="meat">Meat</option><option value="poultry">Poultry</option><option value="dairy-eggs">Dairy and eggs</option><option value="pantry">The pantry</option><option value="baking-sweets">Baking and sweets</option><option value="drinks-ingredients">Behind the bar</option><option value="brennans">Words from the Brennan’s menu</option><!--]--></optgroup><!--]--></select></label> <div class="dir svelte-18dcgz" role="group" aria-label="Which way"><button type="button" class="chip svelte-18dcgz on" aria-pressed="true">English to Spanish</button> <button type="button" class="chip svelte-18dcgz" aria-pressed="false">Spanish to English</button></div> <button type="button" class="chip go svelte-18dcgz">Start a round of 10</button></div> <p class="record svelte-18dcgz">0 of 1487 asked here on this device<!--[-1--><!--]-->. <!--[-1--><!--]--></p><!--]--></section></div><!--]--><!----></main> <div class="dock svelte-12qhfyh" data-print="hide"><!--[-1--><!--]--><!----> <!--[-1--><!--]--><!----></div> <footer class="svelte-12qhfyh"><div class="shell">The World Table · 1844 recipes · 171 chapters · Chef’s Lexicon: 797 terms</div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
+			
+			<script>
+				{
+					__sveltekit_1olqg5v = {
+						base: "/table",
+						assets: "/table"
+					};
+
+					const element = document.currentScript.parentElement;
+
+					Promise.all([
+						import("/table/_app/immutable/entry/start.CQWtO7r0.js"),
+						import("/table/_app/immutable/entry/app.B2CCvtvv.js")
+					]).then(([kit, app]) => {
+						kit.start(app, element, {
+							node_ids: [0, 48],
+							data: [null,null],
+							form: null,
+							error: null
+						});
+					});
+				}
+			</script>
+		</div>
+	<script src="/shared/oot-config.js?v=32"></script>
+<script src="/shared/oot-profiles.js?v=32"></script>
+<script src="/shared/oot-home.js?v=32"></script>
+<script src="/shared/oot-auth.js?v=32"></script>
+<script src="/shared/oot-gate.js?v=32"></script>
+<script src="/shared/oot-locks.js?v=32"></script>
+<script src="/shared/oot-pass.js?v=32"></script>
+<script src="/shared/oot-log.js?v=32"></script>
+<script src="/shared/oot-bar.js?v=32"></script>
+</body>
+</html>
