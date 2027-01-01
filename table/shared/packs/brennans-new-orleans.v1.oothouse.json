@@ -3636,7 +3636,7 @@
 				"kept": [
 					{
 						"q": "How do I sell it?",
-						"a": "Offer the papillote to a guest who wants fish that is light but not plain, who likes Mediterranean flavors, or who wants something a little theatrical. Name today's fish first. Pour the Albariño at $16; the Minuty rosé at $17 is the alternative for the tomato and olive; without alcohol, ask the bar what it can pour. Say: “Our Redfish en Papillote is baked in a banana leaf so it steams in its own juices, with crab, olives, tomato and Marcona almonds.”",
+						"a": "Offer the papillote to a guest who wants fish that is light but not plain, who likes Mediterranean flavors, or who wants something a little theatrical. Name today's fish first. Pour the Albariño at $16; the Minuty rosé at $17 is the alternative for the tomato and olive; without alcohol, ask the bar what it can pour. Say: “Our Redfish en Papillote is baked in a banana leaf so it steams in its own juices, with crab, olives, tomato and sorghum.”",
 						"ts": 1798757100000
 					},
 					{
@@ -38426,7 +38426,7 @@
 				"lines": {
 					"value": {
 						"s10": "With your redfish en papillote, the Carbonnieux Blanc: round, fresh white Bordeaux with grapefruit, lemon curd and beeswax.",
-						"s20": "For your redfish en papillote with its crab, I would pour the Carbonnieux Blanc, a white Bordeaux from Pessac-Léognan. It is round and fresh, with grapefruit, lemon curd and beeswax. The grapefruit brightens the fish and crab, and the roundness meets the almonds and olives.",
+						"s20": "For your redfish en papillote with its crab, I would pour the Carbonnieux Blanc, a white Bordeaux from Pessac-Léognan. It is round and fresh, with grapefruit, lemon curd and beeswax. The grapefruit brightens the fish and crab, and the roundness meets the sorghum and olives.",
 						"s45": "You have the redfish en papillote, Gulf fish wrapped in banana leaf with crab, sorghum, olives and tomato. Fish and crab with herbs want a white that is round yet fresh, so I would pour the Carbonnieux Blanc. It is Sauvignon Blanc with Sémillon from Pessac-Léognan, a classified growth of the Graves, from the 2016 harvest. It is aged in barrel. It is round and fresh, with grapefruit, lemon curd and beeswax, and a smoky, stony finish. That grapefruit brightens the fish and crab, and the round body meets the sorghum.",
 						"sale": "Carbonnieux 2016 is classified white Bordeaux, Sauvignon Blanc with Sémillon: grapefruit, beeswax and toast, round and fresh. Offer it by the bottle with fish, crab and fresh herbs."
 					},
