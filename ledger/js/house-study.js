@@ -60,7 +60,7 @@ var HS_WORDS = {
   clear: 'Clear the search',
   read: 'Menus read {date}',
   progress: '{studied} of {total} studied · {got} got it last time · {again} again',
-  progressNone: 'Start with a drink, then try Service rehearsal.',
+  progressNone: 'Choose a drink and describe it aloud before Service rehearsal.',
   cards: 'Flash cards',
   weak: 'My weak ones ({n})',
   weakNone: 'My weak ones: none yet',
@@ -604,7 +604,7 @@ function hsAskInstalled(room){
     const urls = HS_ROOM_ENTRIES[room] || [];
     let p = Promise.resolve(false);
     urls.forEach(function(u){ p = p.then(function(hit){ return hit || caches.match(u, { ignoreSearch: true }).then(function(r){ return !!r; }); }); });
-    p.then(function(hit){ HS_INSTALLED[room] = !!hit; if(hsState().open && state.tab === 'menu' && typeof houseRepaint === 'function') houseRepaint(); },
+    p.then(function(hit){ HS_INSTALLED[room] = !!hit; if(typeof refreshMenuLinks === "function") refreshMenuLinks(); if(hsState().open && state.tab === 'menu' && typeof houseRepaint === 'function') houseRepaint(); },
       function(){ HS_INSTALLED[room] = false; });
   } catch (e) { HS_INSTALLED[room] = false; }
 }
@@ -822,7 +822,6 @@ function hsHeaderHTML(h, rows){
   return '<section class="panel hs-head" aria-labelledby="hs-house">'
     + '<div class="hs-head-top"><h2 class="hs-house" id="hs-house">' + esc(h.name) + '</h2>'
     + '<button class="hs-quiet" data-act="menu-view" data-v="rehearsal">Practise the menu</button></div>'
-    + '<p class="hs-soft">Choose a section, read a drink, then practise describing it to a guest.</p>'
     + '<div class="hs-progress">' + esc(progressLine) + '</div>'
     + mealChips
     + '</section>';
@@ -992,7 +991,7 @@ function hsListHTML(h){
     + '<div id="hs-rows" class="col-sm">' + houseStudyRowsHTML() + '</div>'
     + (hsPastCount(h) ? '<section class="hs-group hs-doors" aria-labelledby="hs-past-h"><h3 class="hs-h3" id="hs-past-h" tabindex="-1">' + esc(hsSay('pastDoor')) + '</h3>' + houseStudyPastDoorHTML() + '</section>' : '')
     + '<div class="hs-facts">' + esc(facts) + '</div>'
-    + also
+    + (h.id === 'h-g02pdomw' && hsShared() && typeof houseFlowNavHTML === 'function' ? '' : also)
     + '</div>';
 }
 

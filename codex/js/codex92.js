@@ -366,6 +366,16 @@ function v92After() {
         var fold = v91Fold('Lineup checks & five pours','lineup',[]);
         before.before(fold); fold.appendChild(before);
       }
+    } else if (v === 'brennans' && root.querySelector('#v28-q')) {
+      var findWine = v91Btn('Find a wine',function(){
+        var field = root.querySelector('#v28-q');
+        if (field) {
+          field.focus({preventScroll:true});
+          field.scrollIntoView({block:'center'});
+        }
+      },'wine-find');
+      nav.after(v92Bar(button));
+      nav.prepend(findWine);
     } else nav.after(v92Bar(button));
   }
   if (v === 'housedish') {
@@ -431,9 +441,40 @@ function v92After() {
     }
   }
   if (v === 'grapes' && jump) {
+    var grapeTitle = head.querySelector('.sub');
+    if (grapeTitle) grapeTitle.textContent = 'Start with the Certified twenty or search by grape and synonym.';
+    var cardsLine = root.querySelector('#v68-cards-door .v25row-line');
+    if (cardsLine) cardsLine.textContent = 'Practise by colour, by variety or at the table.';
+    var other = root.querySelector('[aria-labelledby="v53-g-every"]');
+    if (other) {
+      var line = root.querySelector('#v57-filterline');
+      var extra = v91Fold('More grapes by colour','grape-index',[]);
+      other.before(extra);
+      extra.appendChild(other);
+      if (line && !line.hidden) extra.open = true;
+      var jumps = root.querySelector('.v53-jumps');
+      if (jumps) jumps.addEventListener('click',function(e){
+        if (e.target.closest('[data-to="v53-g-every"],[data-to="v53-g-whites"],[data-to="v53-g-reds"]')) extra.open = true;
+      },true);
+    }
     jump.replaceChildren(v92Flight(),v91Btn('Exam regions & styles',function () { v91Go('cmstasting'); }));
   }
   if (v === 'worldmap' && jump) {
+    var hub = root.querySelector('#v55-hub');
+    var finder = hub && hub.querySelector('.v55-find'), regions = hub && hub.querySelector('.v55-regions');
+    if (finder && regions) {
+      // The same results, labels and event handlers serve browsing and searching.
+      var slot = document.createComment('region directory');
+      regions.before(slot);
+      head.after(finder);
+      var field = finder.querySelector('input');
+      function arrangeRegions() {
+        if (field.value.trim()) finder.after(regions);
+        else slot.after(regions);
+      }
+      field.addEventListener('input',arrangeRegions);
+      arrangeRegions();
+    }
     var wines = v92Cases();
     var intro = root.querySelector('.v32-line');
     if (intro && intro.textContent.includes('Every region opens')) intro.textContent = 'Locate a vineyard, explain what shapes the wine, then connect it to a dish.';
@@ -448,11 +489,31 @@ function v92After() {
     if (cue) cue.textContent = 'Start with a guest case. For a shift, open the lineup below. For exam practice, choose Practical.';
   }
   if (v === 'brennans') {
+    if (nav && typeof V28_SUITE !== 'undefined' && V28_SUITE) {
+      var menu = v91Node('nav','house-switch');
+      menu.setAttribute('aria-label','Brennan’s menus');
+      function other(room,label,url){
+        var a = v91Node('a','',label);
+        a.dataset.room = room;
+        a.dataset.label = label;
+        a.dataset.destination = url;
+        return a;
+      }
+      var here = v91Node('span','','Wine');
+      here.setAttribute('aria-current','true');
+      menu.append(other('table','Food','/table/menu'),other('ledger','Drinks','/ledger/#/menu'),here);
+      nav.before(menu);
+      refreshMenuLinks();
+    }
     if (nav) v92DinnerUpdate(nav);
     var empty = root.querySelector('.v28-progress');
-    if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'New to the list? Choose On the floor to practise a first order.';
+    if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'Try a first order in On the floor, then rehearse the pour.';
   }
   if (v === 'more') {
+    var reading = root.querySelector('.v55-libgroup'), find = root.querySelector('.v66-find');
+    if (reading && find) find.after(reading);
+    var oldRooms = root.querySelector('.v90-moregroup');
+    if (oldRooms) oldRooms.parentElement.appendChild(oldRooms);
     var door = root.querySelector('#v73-prog-door');
     if (door && V92.s.retry.length) door.after(v92Bar(v92Entry('Retry service cases · '+V92.s.retry.length,'R')));
     root.querySelectorAll('.secgroup').forEach(function (x) {
@@ -485,4 +546,26 @@ if (typeof render === 'function' && typeof v91Node === 'function') {
 if (typeof V32 !== 'undefined' && V32 && !V32.moved && /^#\/v\/shift\/?$/.test(V32.initialHash || '')) {
   v32Apply({view:'shift'},null);
   V32.pend = 'replace';
+}
+
+function refreshMenuLinks(){
+  if(typeof document === 'undefined' || !document.querySelector) return;
+  const menu = document.querySelector('.house-switch');
+  if(!menu || !menu.querySelectorAll) return;
+  menu.querySelectorAll('[data-room]').forEach(function(link){
+    const room = link.dataset.room;
+    const enabled = v28Online() || V28_ROOMS[room] === true;
+    if(enabled) {
+      link.setAttribute('href',link.dataset.destination);
+      link.removeAttribute('aria-disabled');
+    } else {
+      link.removeAttribute('href');
+      link.setAttribute('aria-disabled','true');
+    }
+    link.textContent = link.dataset.label + (enabled ? '' : ' · offline');
+  });
+}
+if(typeof window !== 'undefined' && window.addEventListener){
+  window.addEventListener('online',refreshMenuLinks);
+  window.addEventListener('offline',refreshMenuLinks);
 }
