@@ -1,7 +1,7 @@
 The World Table
-commit 8ce150e58f78fa0acd7c6095eabaf5016d8f62bf
+commit 670f1d29410b4af12215c5261f65785cac567a27
 branch codex/table-learning
-built  2027-01-01T15:35:49.775Z
+built  2027-01-02T07:17:57.395Z
 
 Written by tools/postbuild.mjs. The monorepo wing is a copy of this
 directory; this file is how a copy says where it came from.
